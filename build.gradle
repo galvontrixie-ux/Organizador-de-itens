@@ -1,3 +1,16 @@
 plugins {
-    id 'com.android.application' version '8.5.2' apply false
+    id 'com.android.application'
+}
+
+android {
+    namespace 'br.com.meuorganizador'
+    compileSdk 34
+
+    defaultConfig {
+        applicationId 'br.com.meuorganizador'
+        minSdk 23
+        targetSdk 28
+        versionCode 1
+        versionName '1.0'
+    }
 }
