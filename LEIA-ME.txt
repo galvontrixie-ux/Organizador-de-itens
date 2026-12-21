@@ -1,0 +1,21 @@
+MEU ORGANIZADOR — PROJETO ANDROID
+
+Este projeto transforma o organizador em um aplicativo Android simples.
+Os dados ficam armazenados localmente no aparelho, dentro do armazenamento
+do aplicativo. Desinstalar o aplicativo pode apagar esses dados; use a
+opção de exportar/backup do próprio organizador para guardar uma cópia.
+
+COMO GERAR O APK PELO GITHUB
+1. Crie um repositório novo no GitHub, com o nome meu-organizador.
+2. Envie todos os arquivos e pastas deste projeto para o repositório.
+   É importante manter a pasta .github/workflows e sua estrutura.
+3. Abra a aba Actions do repositório.
+4. Se aparecer uma confirmação para permitir Actions, autorize.
+5. Abra o fluxo "Gerar APK Android" e toque em Run workflow
+   (ou aguarde a compilação automática após enviar os arquivos).
+6. Quando terminar com sucesso, abra a execução e procure Artifacts.
+7. Baixe "Meu-Organizador-APK", extraia o ZIP e instale app-debug.apk
+   no Android. Talvez seja necessário autorizar a instalação pelo navegador
+   ou pelo gerenciador de arquivos.
+
+O APK é de depuração (debug), adequado para instalar e testar no seu aparelho.
